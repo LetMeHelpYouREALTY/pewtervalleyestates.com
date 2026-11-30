@@ -60,7 +60,8 @@ export function HeroSection() {
               <span className={styles.highlight}>Dr. Jan Duffy</span>
             </h1>
             <p className={styles.heroSubtitle}>
-              Local guidance for Pewter Valley Estates and Silverado Ranch (89183): buying, selling,
+              Local guidance for Pewter Valley Estates, a Richmond American Homes community near
+              Pyle Avenue in Las Vegas, and nearby Silverado Ranch (89183): buying, selling,
               investment strategy, and neighborhood-focused market insight.
             </p>
             <div className={styles.heroStats}>
