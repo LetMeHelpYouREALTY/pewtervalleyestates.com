@@ -11,7 +11,7 @@ import styles from "./page.module.css"
 
 const PATH = "/schedule"
 const TITLE = `Schedule a Consultation | ${SITE_CONFIG.businessName}`
-const DESCRIPTION = `Book a 15-minute real estate consultation with Dr. Jan Duffy for Pewter Valley Estates, Silverado Ranch, and nearby Las Vegas/Henderson areas.`
+const DESCRIPTION = `Book a 30-minute real estate consultation with Dr. Jan Duffy for Pewter Valley Estates, Silverado Ranch, and nearby Las Vegas/Henderson areas.`
 
 export const metadata: Metadata = buildPageMetadata({
   title: TITLE,
@@ -22,7 +22,7 @@ export const metadata: Metadata = buildPageMetadata({
 
 const scheduleFaqs = [
   {
-    question: "What is covered in the 15-minute consultation?",
+    question: "What is covered in the 30-minute consultation?",
     answer:
       "We cover your goals, timeline, and the most practical next steps for buying, selling, or investing in Pewter Valley Estates and nearby Silverado Ranch areas.",
   },
@@ -57,7 +57,7 @@ export default function SchedulePage() {
           </ol>
         </nav>
 
-        <h1 className={styles.h1}>Schedule a 15-Minute Consultation</h1>
+        <h1 className={styles.h1}>Schedule a 30-Minute Consultation</h1>
         <p className={styles.p}>
           Choose a time that works for you. For urgent questions, call{" "}
           <a href={`tel:${SITE_CONFIG.phoneTel}`}>{SITE_CONFIG.phone}</a>.

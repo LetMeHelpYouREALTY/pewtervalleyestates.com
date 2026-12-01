@@ -229,7 +229,7 @@ export const MARKETING_PAGES: Record<string, MarketingPage> = {
     paragraphs: [
       "Dr. Jan Duffy is a Las Vegas REALTOR® with Berkshire Hathaway HomeServices Nevada Properties (license S.0197614.LLC), licensed since 2008 and grounded in decades of local Las Vegas experience.",
       "She focuses on Pewter Valley Estates, Silverado Ranch (89183), and nearby Southwest Las Vegas—helping buyers and sellers with clear pricing, practical next steps, and honest neighborhood context.",
-      "Expect straight answers, regular updates, and a process built around your timeline—not pressure tactics. Call or schedule a 15-minute consultation when you are ready to talk through options.",
+      "Expect straight answers, regular updates, and a process built around your timeline—not pressure tactics. Call or schedule a 30-minute consultation when you are ready to talk through options.",
     ],
     faqs: [
       {
@@ -244,7 +244,7 @@ export const MARKETING_PAGES: Record<string, MarketingPage> = {
       },
       {
         question: "How do I get started?",
-        answer: `Call ${SITE_CONFIG.phone}, use the contact page, or book a 15-minute consultation. Bring your timeline, budget range, and top must-haves.`,
+        answer: `Call ${SITE_CONFIG.phone}, use the contact page, or book a 30-minute consultation. Bring your timeline, budget range, and top must-haves.`,
       },
     ],
   },

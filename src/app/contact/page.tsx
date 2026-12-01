@@ -75,7 +75,7 @@ export default function ContactPage() {
             Prefer a scheduled call?{" "}
             <CalendlyPopupLink
               className={styles.calendlyLink}
-              label="Book a 15-minute consultation"
+              label="Book a 30-minute consultation"
             />
           </p>
         </header>
@@ -85,7 +85,7 @@ export default function ContactPage() {
             <h2 id="contact-form-heading" className={styles.h2}>
               Schedule a consultation
             </h2>
-            <CalendlyInlineWidget title="Book your 15-minute call" showHeading={false} />
+            <CalendlyInlineWidget title="Book your 30-minute consultation" showHeading={false} />
             <p className={styles.calendlyCta}>
               Looking for neighborhood details first?{" "}
               <Link href="/neighborhood-insights" className={styles.calendlyLink}>

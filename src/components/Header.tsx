@@ -336,7 +336,7 @@ export function Header() {
             rel="noopener noreferrer"
             onClick={() => setMobileOpen(false)}
           >
-            Schedule 15-Min Consultation
+            Schedule 30-Min Consultation
           </a>
         </nav>
       ) : null}

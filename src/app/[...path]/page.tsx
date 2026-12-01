@@ -165,7 +165,7 @@ export default async function MarketingCatchAllPage({ params }: Props) {
             {" · "}
             <Link href="/contact">Contact</Link>
             {" · "}
-            <CalendlyPopupLink label="Schedule a 15-minute call" />
+            <CalendlyPopupLink label="Schedule a 30-minute consultation" />
             {" · "}
             <Link href="/schedule">Open full scheduler</Link>
           </p>
