@@ -17,21 +17,19 @@ export function Pathways() {
   return (
     <section className={styles.pathways}>
       <div className={styles.container}>
-        <h2 className={styles.sectionTitle}>Choose Your Path</h2>
+        <h2 className={styles.sectionTitle}>How can Dr. Jan Duffy help today?</h2>
         <div className={styles.buyerSellerSplit}>
           <div className={styles.pathCard}>
-            <div className={styles.pathIcon} aria-hidden>
-              🏠
-            </div>
-            <h3 className={styles.pathHeading}>I Want to Buy a Home</h3>
+            <h3 className={styles.pathHeading}>Buying in 89183</h3>
             <p className={styles.pathDescription}>
-              Get instant access to all available homes in Pewter Valley Estates. Expert guidance from search to closing.
+              Browse current homes near Pewter Valley Estates, then get a short list matched to your
+              commute, budget, and must-haves.
             </p>
             <ul className={styles.pathBenefits}>
-              <li>✓ Current homes for sale</li>
-              <li>✓ Free home search &amp; alerts</li>
-              <li>✓ Offer and negotiation help</li>
-              <li>✓ Guidance from first tour to closing</li>
+              <li>Current homes for sale</li>
+              <li>Search alerts for new matches</li>
+              <li>Offer and negotiation support</li>
+              <li>Guidance from first tour to closing</li>
             </ul>
             <div className={styles.pathCtas}>
               <Link
@@ -46,24 +44,22 @@ export function Pathways() {
                 className={styles.ctaPhone}
                 onClick={() => handleCtaClick("phone", "buyer")}
               >
-                📞 Call {SITE_CONFIG.phone}
+                Call {SITE_CONFIG.phone}
               </a>
             </div>
           </div>
 
           <div className={styles.pathCard}>
-            <div className={styles.pathIcon} aria-hidden>
-              💰
-            </div>
-            <h3 className={styles.pathHeading}>I Want to Sell My Home</h3>
+            <h3 className={styles.pathHeading}>Selling your home</h3>
             <p className={styles.pathDescription}>
-              Get a free home valuation and expert marketing to sell faster and for more money.
+              Start with a free valuation grounded in recent nearby sales, then a clear pricing and
+              marketing plan for ZIP 89183 buyers.
             </p>
             <ul className={styles.pathBenefits}>
-              <li>✓ Free home valuation</li>
-              <li>✓ Professional marketing</li>
-              <li>✓ Expert pricing strategy</li>
-              <li>✓ Faster sales, higher prices</li>
+              <li>Free home valuation</li>
+              <li>Prep checklist before photos</li>
+              <li>Pricing strategy from recent comps</li>
+              <li>Marketing aimed at local searchers</li>
             </ul>
             <div className={styles.pathCtas}>
               <Link
@@ -78,7 +74,7 @@ export function Pathways() {
                 className={styles.ctaPhone}
                 onClick={() => handleCtaClick("phone", "seller")}
               >
-                📞 Call {SITE_CONFIG.phone}
+                Call {SITE_CONFIG.phone}
               </a>
             </div>
           </div>

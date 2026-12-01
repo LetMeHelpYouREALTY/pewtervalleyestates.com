@@ -4,7 +4,8 @@
  * Gallery shots may be temporary stock until real Pewter Valley Estates photos are supplied.
  */
 export const MARKETING_IMAGES = {
-  hero: "/images/hero-marketing.jpg",
+  // Prefer the local community visual for the hero so the first viewport matches 89183.
+  hero: "/photos/pewter-valley-community.jpg",
   og: "/images/og-marketing.jpg",
   community: "/photos/pewter-valley-community.jpg",
   headshot: "/images/dr-jan-headshot.jpg",

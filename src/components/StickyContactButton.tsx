@@ -31,6 +31,8 @@ export function StickyContactButton() {
 
   if (!mobile || !visible) return null
 
+  const page = typeof window !== "undefined" ? window.location.pathname : "unknown"
+
   return (
     <div className={styles.stickyContact}>
       <div className={styles.contactButtons}>
@@ -40,7 +42,7 @@ export function StickyContactButton() {
           onClick={() =>
             trackEvent("sticky_phone_click", {
               phone_number: SITE_CONFIG.phone,
-              page: "home",
+              page,
             })
           }
         >
@@ -51,7 +53,7 @@ export function StickyContactButton() {
           className={`${styles.contactBtn} ${styles.book}`}
           target="_blank"
           rel="noreferrer"
-          onClick={() => trackEvent("sticky_book_click", { page: "home" })}
+          onClick={() => trackEvent("sticky_book_click", { page })}
         >
           Book
           <span className={styles.srOnly}> (opens Calendly in a new tab)</span>
@@ -62,7 +64,7 @@ export function StickyContactButton() {
           onClick={() =>
             trackEvent("sticky_text_click", {
               phone_number: SITE_CONFIG.phone,
-              page: "home",
+              page,
             })
           }
         >

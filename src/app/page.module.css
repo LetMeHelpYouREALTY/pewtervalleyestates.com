@@ -74,9 +74,21 @@
 }
 
 .pathBenefits li {
-  padding: var(--space-2) 0;
+  position: relative;
+  padding: var(--space-2) 0 var(--space-2) 1.15rem;
   color: var(--color-slate-700);
   font-size: 0.95rem;
+}
+
+.pathBenefits li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.95rem;
+  width: 0.4rem;
+  height: 0.4rem;
+  border-radius: 999px;
+  background: var(--color-gold-500);
 }
 
 .pathCtas {

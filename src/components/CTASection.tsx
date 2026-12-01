@@ -30,7 +30,7 @@ export function CTASection() {
                   <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
                   <polyline points="22,4 12,14.01 9,11.01" />
                 </svg>
-                <span>No Obligation Consultation</span>
+                <span>15-minute strategy call</span>
               </div>
               <div className={styles.feature}>
                 <svg
@@ -44,7 +44,7 @@ export function CTASection() {
                   <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
                   <polyline points="22,4 12,14.01 9,11.01" />
                 </svg>
-                <span>Flexible Financing Options</span>
+                <span>89183 / Silverado Ranch focus</span>
               </div>
               <div className={styles.feature}>
                 <svg
@@ -58,21 +58,19 @@ export function CTASection() {
                   <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
                   <polyline points="22,4 12,14.01 9,11.01" />
                 </svg>
-                <span>Move-In Ready Homes</span>
+                <span>Direct line: {SITE_CONFIG.phone}</span>
               </div>
             </div>
           </div>
 
           <div className={styles.ctaForm}>
             <div className={styles.formHeader}>
-              <h3>Book Your Free Information Session</h3>
-              <p>Schedule time to review floor plans, pricing, and community details</p>
+              <h3>Book a 15-minute consultation</h3>
+              <p>Review pricing, a short list, or listing timing with Dr. Jan Duffy.</p>
             </div>
-            <CalendlyInlineWidget title="Schedule your free consultation" />
+            <CalendlyInlineWidget title="Schedule your consultation" />
             <div className={styles.formFooter}>
-              <p>
-                Booking through Calendly connects you directly with {SITE_CONFIG.name}.
-              </p>
+              <p>Booking connects you directly with {SITE_CONFIG.name}.</p>
             </div>
           </div>
         </div>

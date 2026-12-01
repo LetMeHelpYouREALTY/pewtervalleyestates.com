@@ -29,14 +29,15 @@ export function HeroSection() {
       <div className={styles.heroContent}>
         <div className={styles.container}>
           <div className={styles.heroText}>
-            <p className={styles.brandLine}>{SITE_CONFIG.name}</p>
+            <p className={styles.brandLine}>{SITE_CONFIG.businessName}</p>
             <h1 className={styles.heroTitle}>
-              Pewter Valley Estates Real Estate
+              Pewter Valley Estates with{" "}
+              <span className={styles.highlight}>Dr. Jan Duffy</span>
             </h1>
             <p className={styles.heroSubtitle}>
-              Local guidance for Pewter Valley Estates, a Richmond American Homes community near
-              Pyle Avenue in Las Vegas, and nearby Silverado Ranch (89183): buying, selling, and
-              investment strategy.
+              Private guidance for buying or selling ranch-style homes in Las Vegas ZIP 89183 and
+              nearby Silverado Ranch—clear pricing, curated short lists, and next steps that fit
+              your timeline.
             </p>
             <div className={styles.heroActions}>
               <a

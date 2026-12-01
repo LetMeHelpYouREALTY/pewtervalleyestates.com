@@ -3,6 +3,7 @@ import Script from "next/script"
 import { Footer } from "@/components/Footer"
 import { Header } from "@/components/Header"
 import { JsonLd } from "@/components/JsonLd"
+import { StickyContactButton } from "@/components/StickyContactButton"
 import { GA_MEASUREMENT_ID } from "@/lib/analytics"
 import { MARKETING_IMAGES } from "@/lib/marketing-images"
 import {
@@ -111,6 +112,7 @@ gtag('config', '${GA_MEASUREMENT_ID}', { anonymize_ip: true });
           <Header />
           <main id="main-content">{children}</main>
           <Footer />
+          <StickyContactButton />
         </Providers>
         <Script
           id="fub-widget-tracker"

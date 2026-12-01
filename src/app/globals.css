@@ -4,6 +4,11 @@
 
 @import "@fontsource/fira-mono";
 @import "@fontsource/inter";
+@import "@fontsource/nunito-sans/400.css";
+@import "@fontsource/nunito-sans/600.css";
+@import "@fontsource/nunito-sans/700.css";
+@import "@fontsource/playfair-display/400.css";
+@import "@fontsource/playfair-display/600.css";
 
 :root {
   --font-sans:

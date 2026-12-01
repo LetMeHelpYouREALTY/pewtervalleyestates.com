@@ -9,7 +9,7 @@ import { NAPDisplay } from "@/components/NAPDisplay"
 import { PageViewTracker } from "@/components/PageViewTracker"
 import { RealScoutListings } from "@/components/RealScoutListings"
 import { RelatedPages } from "@/components/RelatedPages"
-import { StickyContactButton } from "@/components/StickyContactButton"
+import { TestimonialsSection } from "@/components/TestimonialsSection"
 import { buildPageMetadata, DEFAULT_OG_IMAGE_PATH } from "@/lib/metadata"
 import { generateBreadcrumbSchema, generateFAQSchema, generateWebPageSchema } from "@/lib/schema"
 import { SITE_CONFIG } from "@/lib/site-contact"
@@ -69,6 +69,8 @@ export default function HomePage() {
 
       <Pathways />
 
+      <RealScoutListings />
+
       <FeaturesSection />
 
       <EngagementBand />
@@ -91,6 +93,8 @@ export default function HomePage() {
         </div>
       </section>
 
+      <TestimonialsSection />
+
       <section className={styles.contentSection} aria-labelledby="home-faq-heading">
         <div className={styles.container}>
           <h2 id="home-faq-heading" className={styles.sectionTitle}>
@@ -112,16 +116,12 @@ export default function HomePage() {
           <NAPDisplay showGoogleReviewsLink showDirections />
           <h2 className={styles.sectionTitle}>Start with the page that matches your goal</h2>
           <p className={styles.listingsSubtitle}>
-            We split long content into focused pages so each experience is shorter, clearer, and
-            easier to act on.
+            Prefer a focused next step? Jump to services, neighborhood context, or direct contact.
           </p>
           <div className={styles.listingsCardsGrid}>
             <div className={styles.listingsCard}>
               <h3>Buyer &amp; Seller Services</h3>
-              <p>
-                Scheduling, strategy, pricing guidance, and social proof now live on a dedicated
-                services page.
-              </p>
+              <p>Strategy, scheduling, and pricing guidance in one place.</p>
               <Link
                 href="/buyer-seller-services"
                 className={`${styles.cardButton} ${styles.cardButtonPrimary}`}
@@ -131,10 +131,7 @@ export default function HomePage() {
             </div>
             <div className={styles.listingsCard}>
               <h3>Neighborhood Insights</h3>
-              <p>
-                Community quick facts, map context, local FAQs, and area comparison links are now in
-                one place.
-              </p>
+              <p>Community facts, map context, and area comparison links.</p>
               <Link
                 href="/neighborhood-insights"
                 className={`${styles.cardButton} ${styles.cardButtonSecondary}`}
@@ -144,10 +141,7 @@ export default function HomePage() {
             </div>
             <div className={styles.listingsCard}>
               <h3>Contact &amp; Calendar</h3>
-              <p>
-                Use the contact page for direct scheduling, map directions, and additional review
-                context.
-              </p>
+              <p>Call, directions, and a consultation booking link.</p>
               <Link href="/contact" className={`${styles.cardButton} ${styles.cardButtonPrimary}`}>
                 Open Contact
               </Link>
@@ -156,10 +150,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <RealScoutListings />
-
       <RelatedPages currentPage="/" />
-      <StickyContactButton />
     </div>
   )
 }

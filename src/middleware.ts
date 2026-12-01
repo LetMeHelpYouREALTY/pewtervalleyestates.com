@@ -4,11 +4,18 @@ import { NextResponse } from "next/server"
 const CANONICAL_HOST = "www.pewtervalleyestates.com"
 
 export function middleware(request: NextRequest) {
-  // Enforce one canonical host/protocol for all route requests.
+  // Enforce one canonical host/protocol for all public route requests.
+  // Skip localhost / private loopback so local preview and agent QA work.
   const host = request.headers.get("host") || request.nextUrl.host
+  const hostname = host.split(":")[0] || ""
+  const isLocalHost =
+    hostname === "localhost" ||
+    hostname === "127.0.0.1" ||
+    hostname === "::1" ||
+    hostname.endsWith(".local")
   const proto =
     request.headers.get("x-forwarded-proto") || request.nextUrl.protocol.replace(":", "")
-  const needsCanonicalRedirect = host !== CANONICAL_HOST || proto !== "https"
+  const needsCanonicalRedirect = !isLocalHost && (host !== CANONICAL_HOST || proto !== "https")
   if (needsCanonicalRedirect) {
     const destination = request.nextUrl.clone()
     destination.protocol = "https"

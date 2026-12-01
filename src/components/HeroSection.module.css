@@ -81,6 +81,10 @@
   font-weight: 700;
 }
 
+.highlight {
+  color: var(--color-gold-500);
+}
+
 .heroTitle {
   font-family: var(--font-display);
   font-size: clamp(2.35rem, 3.2vw + 1.2rem, 3.75rem);
@@ -89,6 +93,7 @@
   margin: 0 0 var(--space-4);
   color: var(--color-white);
   letter-spacing: -0.02em;
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.35);
 }
 
 .heroSubtitle {
