@@ -8,6 +8,7 @@ declare global {
           "agent-encoded-id"?: string
           "sort-order"?: string
           "listing-status"?: string
+          /** Comma-separated RealScout codes, e.g. SFR or SFR,MF,TC */
           "property-types"?: string
         },
         HTMLElement
