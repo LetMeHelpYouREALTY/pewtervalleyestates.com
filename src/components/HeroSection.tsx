@@ -3,10 +3,14 @@
 import Image from "next/image"
 import Link from "next/link"
 import { trackEvent } from "@/lib/analytics"
+import { calendlyUrl } from "@/lib/calendly"
 import { MARKETING_IMAGES } from "@/lib/marketing-images"
+import { SITE_CONFIG } from "@/lib/site-contact"
 import styles from "./HeroSection.module.css"
 
 export function HeroSection() {
+  const bookUrl = calendlyUrl("hero")
+
   return (
     <section className={styles.hero}>
       <div className={styles.heroBackground}>
@@ -25,67 +29,41 @@ export function HeroSection() {
       <div className={styles.heroContent}>
         <div className={styles.container}>
           <div className={styles.heroText}>
+            <p className={styles.brandLine}>{SITE_CONFIG.name}</p>
             <h1 className={styles.heroTitle}>
-              Pewter Valley Estates Real Estate | Buy, Sell & Invest with{" "}
-              <span className={styles.highlight}>Dr. Jan Duffy</span>
+              Pewter Valley Estates Real Estate
             </h1>
             <p className={styles.heroSubtitle}>
               Local guidance for Pewter Valley Estates, a Richmond American Homes community near
-              Pyle Avenue in Las Vegas, and nearby Silverado Ranch (89183): buying, selling,
-              investment strategy, and neighborhood-focused market insight.
+              Pyle Avenue in Las Vegas, and nearby Silverado Ranch (89183): buying, selling, and
+              investment strategy.
             </p>
-            <div className={styles.heroStats}>
-              <div className={styles.stat}>
-                <span className={styles.statNumber}>89183</span>
-                <span className={styles.statLabel}>Local Zip Focus</span>
-              </div>
-              <div className={styles.stat}>
-                <span className={styles.statNumber}>Buyer</span>
-                <span className={styles.statLabel}>Representation</span>
-              </div>
-              <div className={styles.stat}>
-                <span className={styles.statNumber}>Seller</span>
-                <span className={styles.statLabel}>Strategy</span>
-              </div>
-            </div>
             <div className={styles.heroActions}>
-              <Link
-                href="/homes-for-sale"
+              <a
+                href={`tel:${SITE_CONFIG.phoneTel}`}
                 className={`${styles.ctaButton} ${styles.ctaPrimary}`}
                 onClick={() =>
-                  trackEvent("hero_cta_click", { action: "homes_for_sale", section: "hero" })
+                  trackEvent("hero_cta_click", { action: "call", phone_number: SITE_CONFIG.phone })
                 }
               >
-                <svg
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2"
-                  aria-hidden
-                >
-                  <title>Browse homes</title>
-                  <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4M10 17l5-5-5-5M21 12H9" />
-                </svg>
-                Browse Homes
-              </Link>
-              <Link
-                href="/schedule"
+                Call {SITE_CONFIG.phone}
+              </a>
+              <a
+                href={bookUrl}
                 className={`${styles.ctaButton} ${styles.ctaSecondary}`}
-                onClick={() =>
-                  trackEvent("hero_cta_click", { action: "schedule_consultation", section: "hero" })
-                }
+                target="_blank"
+                rel="noreferrer"
+                onClick={() => trackEvent("hero_cta_click", { action: "calendly_book" })}
               >
-                <svg
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2"
-                  aria-hidden
-                >
-                  <title>Schedule consultation</title>
-                  <path d="M3 3h2l.4 2M7 13h10l4-8H5.4m0 0L7 13m0 0l-2.5 5M7 13l2.5 5m6-5v6a2 2 0 01-2 2H9a2 2 0 01-2-2v-6m8 0V9a2 2 0 00-2-2H9a2 2 0 00-2 2v4.01" />
-                </svg>
-                Schedule Consultation
+                Book consultation
+                <span className={styles.srOnly}> (opens Calendly in a new tab)</span>
+              </a>
+              <Link
+                href="/homes-for-sale"
+                className={`${styles.ctaButton} ${styles.ctaTertiary}`}
+                onClick={() => trackEvent("hero_cta_click", { action: "homes_for_sale" })}
+              >
+                Browse homes
               </Link>
             </div>
           </div>

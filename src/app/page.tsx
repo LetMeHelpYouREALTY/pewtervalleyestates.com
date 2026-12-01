@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 import Link from "next/link"
 import { Pathways } from "@/app/_components/Pathways"
+import { EngagementBand } from "@/components/EngagementBand"
 import { FeaturesSection } from "@/components/FeaturesSection"
 import { HeroSection } from "@/components/HeroSection"
 import { JsonLd } from "@/components/JsonLd"
@@ -69,6 +70,8 @@ export default function HomePage() {
       <Pathways />
 
       <FeaturesSection />
+
+      <EngagementBand />
 
       <section className={styles.contentSection}>
         <div className={styles.container}>

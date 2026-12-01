@@ -111,10 +111,10 @@ export function FeaturesSection() {
     <section className={styles.features}>
       <div className={styles.container}>
         <div className={styles.sectionHeader}>
-          <h2 className={styles.sectionTitle}>Why Choose Pewter Valley Estates?</h2>
+          <h2 className={styles.sectionTitle}>What stands out in Pewter Valley Estates</h2>
           <p className={styles.sectionSubtitle}>
-            Experience the perfect blend of luxury, comfort, and convenience in one of Las
-            Vegas&apos; most desirable communities.
+            Ranch-style plans, ZIP 89183 access, and local pricing help—straight facts for buyers,
+            sellers, and investors comparing Pewter Valley Estates homes.
           </p>
         </div>
         <div className={styles.featuresGrid}>

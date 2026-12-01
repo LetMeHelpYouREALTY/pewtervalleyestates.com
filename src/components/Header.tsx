@@ -146,7 +146,7 @@ export function Header() {
           <span className={styles.ctaText}>{SITE_CONFIG.phone}</span>
         </a>
         <a
-          href="https://calendly.com/drjanduffy/15min"
+          href="https://calendly.com/drjanduffy/buyer-consultation-30-min?utm_source=pewtervalleyestates.com&utm_medium=website&utm_content=header"
           target="_blank"
           rel="noopener noreferrer"
           className={styles.headerSecondaryCta}
@@ -330,7 +330,7 @@ export function Header() {
             Call {SITE_CONFIG.phone}
           </a>
           <a
-            href="https://calendly.com/drjanduffy/15min"
+            href="https://calendly.com/drjanduffy/buyer-consultation-30-min?utm_source=pewtervalleyestates.com&utm_medium=website&utm_content=header"
             className={styles.mobileScheduleCta}
             target="_blank"
             rel="noopener noreferrer"

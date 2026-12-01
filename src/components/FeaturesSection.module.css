@@ -1,6 +1,8 @@
 .features {
   padding: 5rem 0;
-  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+  background:
+    linear-gradient(180deg, rgba(247, 249, 252, 0.92), rgba(241, 245, 249, 0.98)),
+    radial-gradient(circle at 85% 10%, rgba(251, 191, 36, 0.08), transparent 40%);
 }
 
 .container {
@@ -15,11 +17,11 @@
 }
 
 .sectionTitle {
-  font-size: 2.5rem;
-  font-weight: 700;
-  color: #1e3a8a;
+  font-size: clamp(1.85rem, 1.5vw + 1.2rem, 2.5rem);
+  font-weight: 600;
+  color: var(--color-navy-800);
   margin-bottom: 1rem;
-  font-family: "Nunito Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family: var(--font-display);
 }
 
 .sectionSubtitle {
@@ -40,22 +42,23 @@
   width: 100%;
   text-align: left;
   appearance: none;
-  background: white;
-  border-radius: 1rem;
-  padding: 2rem;
-  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
-  transition: all 0.3s ease;
+  background: transparent;
+  border-radius: 0;
+  padding: 1.25rem 0.25rem 1.5rem;
+  box-shadow: none;
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease;
   cursor: pointer;
-  border: 1px solid #e2e8f0;
+  border: none;
+  border-bottom: 1px solid var(--color-slate-200);
 }
 
 .featureCard:hover,
 .featureCard:focus {
-  transform: translateY(-4px);
-  box-shadow:
-    0 20px 25px -5px rgba(0, 0, 0, 0.1),
-    0 10px 10px -5px rgba(0, 0, 0, 0.04);
-  border-color: #fbbf24;
+  transform: translateY(-2px);
+  box-shadow: none;
+  border-color: var(--color-gold-500);
   outline: none;
 }
 
@@ -65,20 +68,21 @@
 }
 
 .featureIcon {
-  width: 4rem;
-  height: 4rem;
-  background: linear-gradient(135deg, #fbbf24, #f59e0b);
-  border-radius: 1rem;
+  width: 2.75rem;
+  height: 2.75rem;
+  background: rgba(7, 20, 39, 0.04);
+  border-radius: 999px;
   display: flex;
   align-items: center;
   justify-content: center;
-  margin-bottom: 1.5rem;
+  margin-bottom: 1rem;
+  border: 1px solid var(--color-slate-200);
 }
 
 .featureIcon svg {
-  width: 2rem;
-  height: 2rem;
-  stroke: #1e3a8a;
+  width: 1.35rem;
+  height: 1.35rem;
+  stroke: var(--color-navy-800);
 }
 
 .featureContent {
@@ -101,12 +105,14 @@
 
 .featureHighlight {
   display: inline-block;
-  background: #dbeafe;
-  color: #1e40af;
-  padding: 0.25rem 0.75rem;
-  border-radius: 9999px;
-  font-size: 0.875rem;
-  font-weight: 600;
+  background: transparent;
+  color: var(--color-navy-600);
+  padding: 0;
+  border-radius: 0;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
 }
 
 @media (max-width: 768px) {
@@ -128,6 +134,6 @@
   }
 
   .featureCard {
-    padding: 1.5rem;
+    padding: 1rem 0 1.25rem;
   }
 }

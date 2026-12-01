@@ -1,6 +1,7 @@
 "use client"
 
 import { useEffect } from "react"
+import { calendlyUrl } from "@/lib/calendly"
 import styles from "./CalendlyWidgets.module.css"
 
 declare global {
@@ -24,11 +25,11 @@ type CalendlyPopupLinkProps = {
   url?: string
 }
 
-const DEFAULT_CALENDLY_URL = "https://calendly.com/drjanduffy/15min"
+const DEFAULT_CALENDLY_URL = calendlyUrl("widget_default")
 
 export function CalendlyPopupLink({
   className,
-  label = "Schedule time with me",
+  label = "Book a consultation",
   url = DEFAULT_CALENDLY_URL,
 }: CalendlyPopupLinkProps) {
   function onClick(event: React.MouseEvent<HTMLAnchorElement>) {
@@ -72,9 +73,9 @@ export function CalendlyBadge() {
       if (!window.Calendly?.initBadgeWidget) return
 
       window.Calendly.initBadgeWidget({
-        url: DEFAULT_CALENDLY_URL,
-        text: "Schedule time with me",
-        color: "#0069ff",
+        url: calendlyUrl("badge"),
+        text: "Book a consultation",
+        color: "#0a2540",
         textColor: "#ffffff",
         branding: false,
       })

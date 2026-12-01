@@ -105,7 +105,7 @@ export function CTASection() {
           <CalendlyPopupLink
             className={`${styles.actionBtn} ${styles.outline}`}
             label="Schedule Tour"
-            url="https://calendly.com/drjanduffy/15min"
+            url="https://calendly.com/drjanduffy/buyer-consultation-30-min?utm_source=pewtervalleyestates.com&utm_medium=website&utm_content=cta_section"
           />
           <Link
             href="/contact"
