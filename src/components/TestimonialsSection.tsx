@@ -17,8 +17,8 @@ export function TestimonialsSection() {
             Real Client Feedback
           </h2>
           <p className={styles.sectionSubtitle}>
-            Prefer first-hand notes from buyers and sellers? Read Google reviews, then book a short
-            call if the fit feels right.
+            Prefer first-hand notes from buyers and sellers? Read verified Google reviews, then call
+            or book a consultation when you are ready.
           </p>
         </div>
 

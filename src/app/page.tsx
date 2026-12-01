@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 import Link from "next/link"
 import { Pathways } from "@/app/_components/Pathways"
+import { ClosingCTA } from "@/components/ClosingCTA"
 import { EngagementBand } from "@/components/EngagementBand"
 import { FeaturesSection } from "@/components/FeaturesSection"
 import { HeroSection } from "@/components/HeroSection"
@@ -79,11 +80,11 @@ export default function HomePage() {
         <div className={styles.container}>
           <h2 className={styles.sectionTitle}>About Pewter Valley Estates</h2>
           <p className={styles.listingsSubtitle}>
-            Pewter Valley Estates is a Richmond American Homes community near Pyle Avenue in Las
-            Vegas, ZIP 89183, with easy access to I-15 and Las Vegas Boulevard. At its April 2025
-            launch, Richmond American offered three ranch-style floor plans with 3 to 4 bedrooms and
-            approximately 1,950 to 2,240 sq ft, with guest suites and cul-de-sac homesites available
-            (Richmond American press release, April 10, 2025).
+            Pewter Valley Estates is a Richmond American Homes community near Pyle Avenue and Haven
+            Street in Las Vegas, ZIP 89183, with easy access to I-15 and Las Vegas Boulevard. At its
+            April 2025 launch, Richmond American offered three ranch-style floor plans with 3 to 4
+            bedrooms and approximately 1,950 to 2,240 sq ft, with guest suites and cul-de-sac
+            homesites available (Richmond American press release, April 10, 2025).
           </p>
           <p className={styles.listingsSubtitle}>
             Weighing a Pewter Valley Estates home as a residence or a rental? Dr. Jan Duffy can pull
@@ -149,6 +150,8 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      <ClosingCTA />
 
       <RelatedPages currentPage="/" />
     </div>
