@@ -2,8 +2,9 @@ import { SITE_CONFIG } from "@/lib/site-contact"
 import styles from "./GoogleReviews.module.css"
 
 export function GoogleReviews() {
-  const reviewsUrl = SITE_CONFIG.googleReviewsUrl || SITE_CONFIG.googleBusinessProfile
-  const profileUrl = SITE_CONFIG.googleBusinessProfile || SITE_CONFIG.googleReviewsUrl
+  const writeReviewUrl = SITE_CONFIG.googleReviewsUrl
+  const viewReviewsUrl = SITE_CONFIG.googleBusinessProfile
+  const hasAnyGoogleLink = Boolean(writeReviewUrl || viewReviewsUrl)
 
   return (
     <section className={styles.googleReviews} aria-labelledby="google-reviews-heading">
@@ -17,9 +18,9 @@ export function GoogleReviews() {
         </div>
 
         <div className={styles.reviewsActions}>
-          {reviewsUrl ? (
+          {writeReviewUrl ? (
             <a
-              href={reviewsUrl}
+              href={writeReviewUrl}
               target="_blank"
               rel="noopener noreferrer"
               className={`${styles.reviewButton} ${styles.primary}`}
@@ -37,23 +38,21 @@ export function GoogleReviews() {
               Write a Google Review
             </a>
           ) : null}
-          {profileUrl ? (
+          {viewReviewsUrl ? (
             <a
-              href={profileUrl}
+              href={viewReviewsUrl}
               target="_blank"
               rel="noopener noreferrer"
               className={`${styles.reviewButton} ${styles.secondary}`}
             >
               View Google Reviews
             </a>
-          ) : (
-            <a
-              href="/contact"
-              className={`${styles.reviewButton} ${styles.secondary}`}
-            >
+          ) : null}
+          {!hasAnyGoogleLink ? (
+            <a href="/contact" className={`${styles.reviewButton} ${styles.secondary}`}>
               Ask Dr. Jan Duffy for recent client feedback
             </a>
-          )}
+          ) : null}
         </div>
       </div>
     </section>

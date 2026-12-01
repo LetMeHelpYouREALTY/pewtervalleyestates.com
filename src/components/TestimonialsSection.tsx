@@ -6,7 +6,8 @@ import { SITE_CONFIG } from "@/lib/site-contact"
 import styles from "./TestimonialsSection.module.css"
 
 export function TestimonialsSection() {
-  const reviewsUrl = SITE_CONFIG.googleReviewsUrl || SITE_CONFIG.googleBusinessProfile
+  // Prefer the business profile (read reviews); write-form URL is for leaving a review.
+  const readReviewsUrl = SITE_CONFIG.googleBusinessProfile
 
   return (
     <section className={styles.testimonials} aria-labelledby="testimonials-heading">
@@ -28,9 +29,9 @@ export function TestimonialsSection() {
               who wrote them.
             </div>
           </div>
-          {reviewsUrl ? (
+          {readReviewsUrl ? (
             <a
-              href={reviewsUrl}
+              href={readReviewsUrl}
               target="_blank"
               rel="noopener noreferrer"
               className={styles.viewReviewsBtn}
@@ -46,7 +47,9 @@ export function TestimonialsSection() {
             <Link
               href="/contact"
               className={styles.viewReviewsBtn}
-              onClick={() => trackEvent("testimonials_contact_click", { source: "testimonials_section" })}
+              onClick={() =>
+                trackEvent("testimonials_contact_click", { source: "testimonials_section" })
+              }
             >
               Share Your Experience{" "}
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden>
