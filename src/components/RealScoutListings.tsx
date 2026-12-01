@@ -4,6 +4,7 @@ import Link from "next/link"
 import Script from "next/script"
 import { useEffect, useRef, useState } from "react"
 import { trackEvent } from "@/lib/analytics"
+import { SITE_CONFIG } from "@/lib/site-contact"
 import styles from "./RealScoutListings.module.css"
 
 const AGENT = "QWdlbnQtMjI1MDUw"
@@ -79,12 +80,12 @@ export function RealScoutListings() {
         <div className={styles.container}>
           <div className={styles.sectionHeader}>
             <h2 id="homes-for-sale-heading">
-              Homes for Sale in Pewter Valley Estates &amp; Southwest Las Vegas
+              Homes for Sale near Pewter Valley Estates (89183)
             </h2>
             <p>
-              Browse current homes for sale, then call Dr. Jan Duffy when you want a short list
-              matched to your budget, commute, and must-haves. New listings refresh throughout the
-              day.
+              Browse current homes for sale in and around Silverado Ranch / Southwest Las Vegas.
+              Some results may be farther out—call Dr. Jan Duffy for a short list focused on Pewter
+              Valley Estates and zip code 89183.
             </p>
           </div>
           <div className={styles.realscoutContainer}>
@@ -92,10 +93,14 @@ export function RealScoutListings() {
           </div>
           <div className={styles.realscoutFooter}>
             <p>
-              <strong>Want help narrowing it down?</strong>{" "}
+              <strong>Want only Pewter Valley / 89183 options?</strong>{" "}
               <Link href="/contact" className={styles.contactLink}>
                 Contact Dr. Jan Duffy
               </Link>{" "}
+              or{" "}
+              <a href={`tel:${SITE_CONFIG.phoneTel}`} className={styles.contactLink}>
+                call {SITE_CONFIG.phone}
+              </a>{" "}
               for a personalized short list.
             </p>
           </div>
