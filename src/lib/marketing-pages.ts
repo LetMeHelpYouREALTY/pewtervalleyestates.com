@@ -6,6 +6,8 @@ export type MarketingPage = {
   h1: string
   paragraphs: string[]
   faqs?: { question: string; answer: string }[]
+  /** When true, page is kept out of search indexes (demo / internal context). */
+  noindex?: boolean
 }
 
 /** Path keys without leading slash (e.g. `silverado-ranch/history`). */
@@ -132,7 +134,7 @@ export const MARKETING_PAGES: Record<string, MarketingPage> = {
   },
   neighborhood: {
     title: `Pewter Valley Estates Neighborhood | ${SITE_CONFIG.businessName}`,
-    description: `Neighborhood overview for Pewter Valley Estates within Silverado Ranch—89183 ranch-style existing homes near Pyle Avenue & S Rancho Destino Rd. Call ${SITE_CONFIG.phone}.`,
+    description: `Neighborhood overview for Pewter Valley Estates within Silverado Ranch—89183 ranch-style homes near Pyle Avenue & Haven Street, Las Vegas. Call ${SITE_CONFIG.phone}.`,
     h1: "Pewter Valley Estates Neighborhood Overview",
     paragraphs: [
       "Pewter Valley Estates is a community within Silverado Ranch, known for ranch-style homes and a quiet residential feel with convenient access to major corridors.",
@@ -247,20 +249,21 @@ export const MARKETING_PAGES: Record<string, MarketingPage> = {
     ],
   },
   "richmond-demo": {
-    title: `Richmond American Homes | ${SITE_CONFIG.businessName}`,
-    description: `Richmond American Homes context for Pewter Valley Estates—guidance for existing homes in Silverado Ranch / 89183. Call ${SITE_CONFIG.phone}.`,
-    h1: "Richmond American Homes in Pewter Valley Estates",
+    title: `Richmond American Floor-Plan Context | ${SITE_CONFIG.businessName}`,
+    description: `Independent floor-plan context for Richmond American–built homes in Pewter Valley Estates (89183). Not an official Richmond American site. Call ${SITE_CONFIG.phone}.`,
+    h1: "Richmond American Floor-Plan Context (Independent Guide)",
+    noindex: true,
     paragraphs: [
-      "Pewter Valley Estates includes Richmond American homes that now sell mainly as previously owned homes.",
-      "If you are comparing similar floor plans, ask for a side-by-side price comparison tied to condition, upgrades, and lot differences.",
-      "Because most homes here are previously owned, floor-plan names matter less than actual condition, updates, and lot tradeoffs.",
+      "This page is an independent guide from Dr. Jan Duffy—not an official Richmond American Homes website or sales office.",
+      "Pewter Valley Estates includes Richmond American–built homes. Compare similar floor plans with a side-by-side price check tied to condition, upgrades, and lot differences.",
+      "Floor-plan names matter less than actual condition, updates, and lot tradeoffs on each address.",
       "Use this page for context, then validate decisions with current listings and recent sold comparables in the same micro-area.",
     ],
     faqs: [
       {
         question: "Are Richmond American homes here new construction?",
         answer:
-          "Generally no. In Pewter Valley Estates, Richmond American homes are mostly previously owned, so each property should be evaluated by condition and upgrades.",
+          "Pewter Valley Estates launched in April 2025 with Richmond American ranch-style plans. Availability and construction status change by lot—evaluate each address by condition, upgrades, and current listing status.",
       },
       {
         question: "How should I compare similar floor plans?",

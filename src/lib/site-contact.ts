@@ -8,7 +8,7 @@ const STATIC_SITE = {
   businessName: "Silverado Ranch | Homes by Dr. Jan Duffy",
   tagline: "Homes by Dr. Jan Duffy",
   description:
-    "Silverado Ranch real estate in Henderson and Clark County—including Pewter Valley Estates, a community within Silverado Ranch (89183). Dr. Jan Duffy helps buyers and sellers with home search, pricing, and neighborhood context.",
+    "Pewter Valley Estates and Silverado Ranch real estate in Las Vegas ZIP 89183 and nearby Clark County. Dr. Jan Duffy helps buyers and sellers with home search, pricing, and neighborhood context.",
   url: "https://www.pewtervalleyestates.com",
   /** Public favicon; used in JSON-LD logo (square asset). */
   logoPath: "/favicon.png",
@@ -17,7 +17,8 @@ const STATIC_SITE = {
   phoneTel: "+17025001955",
   email: "DrDuffy@PewterValleyEstates.com",
   address: {
-    street: "Pyle Avenue and, S Rancho Destino Rd",
+    /** Intersection from Richmond American community materials (Pyle Ave & Haven St, 89183). Confirm against live GBP. */
+    street: "Pyle Avenue and Haven Street",
     city: "Las Vegas",
     state: "Nevada",
     stateAbbr: "NV",

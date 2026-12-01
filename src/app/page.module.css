@@ -266,6 +266,33 @@
   line-height: 1.6;
 }
 
+.faqList {
+  display: grid;
+  gap: var(--space-4);
+  max-width: var(--content-width);
+  margin: 0 auto;
+}
+
+.faqItem {
+  padding: var(--space-4);
+  border: 1px solid var(--color-slate-200);
+  border-radius: var(--radius-md);
+  background: var(--color-slate-100);
+}
+
+.faqQuestion {
+  margin: 0 0 var(--space-2);
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--color-indigo-700);
+}
+
+.faqAnswer {
+  margin: 0;
+  line-height: 1.7;
+  color: var(--color-slate-700);
+}
+
 .listingsCardsGrid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);

@@ -41,6 +41,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     path: pathname,
     ogType: "website",
     ogImagePath: DEFAULT_OG_IMAGE_PATH,
+    noindex: page.noindex === true,
   })
 }
 

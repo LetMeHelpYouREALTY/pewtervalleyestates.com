@@ -28,7 +28,7 @@ const aboutLinks = [
   { label: "Meet Your Realtor", href: "/dr-jan-duffy" },
   { label: "Google Reviews", href: "/google-reviews" },
   { label: "Contact", href: "/contact" },
-  { label: "Virtual Tours", href: "/richmond-demo" },
+  { label: "Floor-plan context", href: "/richmond-demo" },
 ]
 
 const trustItems = [

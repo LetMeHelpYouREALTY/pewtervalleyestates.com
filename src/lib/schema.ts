@@ -53,17 +53,26 @@ export function generateLocalBusinessSchema() {
     worksFor: brokerageOffice(),
     areaServed: [
       {
-        "@type": "City",
-        name: "Las Vegas",
-        containedInPlace: { "@type": "State", name: "Nevada" },
+        "@type": "Place",
+        name: "Pewter Valley Estates",
+        containedInPlace: {
+          "@type": "City",
+          name: "Las Vegas",
+          containedInPlace: { "@type": "State", name: "Nevada" },
+        },
       },
-      { "@type": "City", name: "Henderson" },
       {
         "@type": "Place",
         name: "Silverado Ranch",
         description:
           "Master-planned area in southeast Clark County (89123, 89183). Pewter Valley Estates is a community within Silverado Ranch.",
       },
+      {
+        "@type": "City",
+        name: "Las Vegas",
+        containedInPlace: { "@type": "State", name: "Nevada" },
+      },
+      { "@type": "City", name: "Henderson" },
     ],
     serviceType: [
       "Residential buyer representation",
@@ -138,33 +147,8 @@ export function generateWebPageSchema(title: string, description: string, path =
     url: pageUrl,
     isPartOf: { "@id": `${SITE_CONFIG.url}/#website` },
     about: { "@id": `${SITE_CONFIG.url}/#agent` },
-    mainEntity: {
-      "@type": "RealEstateAgent",
-      "@id": `${SITE_CONFIG.url}/#agent`,
-      name: SITE_CONFIG.name,
-      description: SITE_CONFIG.description,
-      url: SITE_CONFIG.url,
-      telephone: SITE_CONFIG.phoneFormatted,
-      email: SITE_CONFIG.email,
-      identifier: SITE_CONFIG.licenseNumber,
-      address: postalAddress(),
-      worksFor: brokerageOffice(),
-      areaServed: [
-        { "@type": "City", name: "Las Vegas" },
-        { "@type": "City", name: "Henderson" },
-        { "@type": "AdministrativeArea", name: "Clark County" },
-        {
-          "@type": "Place",
-          name: "Silverado Ranch",
-        },
-      ],
-      serviceType: [
-        "Residential real estate sales",
-        "Buyer representation",
-        "Seller representation",
-        "Market analysis",
-      ],
-    },
+    // Reference the sitewide RealEstateAgent node — do not embed a second #agent with different areaServed.
+    mainEntity: { "@id": `${SITE_CONFIG.url}/#agent` },
   }
 }
 

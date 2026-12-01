@@ -22,7 +22,7 @@ const features = [
     icon: "mapPin",
     title: "Southwest Las Vegas Location",
     description:
-      "Near Pyle Avenue and S Rancho Destino Rd (89183) with convenient access to I-15 and Las Vegas Boulevard.",
+      "Near Pyle Avenue and Haven Street in Las Vegas (89183) with convenient access to I-15 and Las Vegas Boulevard.",
     highlight: "ZIP 89183",
   },
   {

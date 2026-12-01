@@ -24,7 +24,7 @@ const faqData = [
   {
     question: "Where is Pewter Valley Estates located?",
     answer:
-      "Pewter Valley Estates is within Silverado Ranch in Southwest Las Vegas, centered around Pyle Avenue and S Rancho Destino Rd, zip code 89183.",
+      "Pewter Valley Estates is in Las Vegas ZIP 89183 near Pyle Avenue and Haven Street, within the Silverado Ranch area.",
   },
   {
     question: "What home styles are common in this area?",
@@ -39,7 +39,7 @@ const faqData = [
 ]
 
 const quickFacts = [
-  ["Location", "Pyle Ave & S Rancho Destino Rd"],
+  ["Location", "Pyle Ave & Haven Street, Las Vegas"],
   ["Zip Code", "89183"],
   ["Area", "Silverado Ranch / Southwest Las Vegas"],
   ["Typical Product", "Ranch-style and single-story homes"],

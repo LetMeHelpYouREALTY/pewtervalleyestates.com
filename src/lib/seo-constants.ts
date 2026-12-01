@@ -5,12 +5,12 @@
 
 export const SILVERADO_RANCH = {
   name: "Silverado Ranch",
-  city: "Henderson",
+  city: "Las Vegas Valley",
   county: "Clark County",
   state: "Nevada",
   zips: ["89123", "89183"],
   summary:
-    "Silverado Ranch is a master-planned area in the southeast Las Vegas Valley (developer American West; roots in the 1990s) with 20+ subdivisions spanning parts of Henderson and Clark County. Pewter Valley Estates is a community within Silverado Ranch (89183). Housing runs from condos and townhomes to single-family and custom estates, with mature lots and strong freeway access toward I-15 and I-215.",
+    "Silverado Ranch is a master-planned area in the southeast Las Vegas Valley (developer American West; roots in the 1990s) with 20+ subdivisions spanning parts of Henderson and Clark County. Pewter Valley Estates is a Richmond American Homes community in Las Vegas ZIP 89183 within the Silverado Ranch area. Housing runs from condos and townhomes to single-family and custom estates, with mature lots and strong freeway access toward I-15 and I-215.",
   marketSnapshotIllustrative: {
     averageValueDisplay: "$476,563",
     avgPricePerSqFtDisplay: "$269",

@@ -93,14 +93,14 @@ export function CTASection() {
             href="/richmond-demo"
             className={`${styles.actionBtn} ${styles.secondary}`}
             onClick={() =>
-              trackEvent("cta_click", { action: "virtual_tour", section: "final_cta" })
+              trackEvent("cta_click", { action: "floor_plan_context", section: "final_cta" })
             }
           >
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden>
-              <title>Virtual tour</title>
+              <title>Floor-plan context</title>
               <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4M10 17l5-5-5-5M21 12H9" />
             </svg>
-            Take Virtual Tour
+            Floor-plan context
           </Link>
           <CalendlyPopupLink
             className={`${styles.actionBtn} ${styles.outline}`}
