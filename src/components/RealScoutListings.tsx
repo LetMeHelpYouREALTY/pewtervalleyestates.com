@@ -4,7 +4,6 @@ import Link from "next/link"
 import Script from "next/script"
 import { useEffect, useRef, useState } from "react"
 import { trackEvent } from "@/lib/analytics"
-import { PalmsListingCard } from "./PalmsListingCard"
 import styles from "./RealScoutListings.module.css"
 
 const AGENT = "QWdlbnQtMjI1MDUw"
@@ -91,7 +90,6 @@ export function RealScoutListings() {
           <div className={styles.realscoutContainer}>
             <div ref={hostRef} className={styles.realscoutHost} />
           </div>
-          <PalmsListingCard />
           <div className={styles.realscoutFooter}>
             <p>
               <strong>Want help narrowing it down?</strong>{" "}

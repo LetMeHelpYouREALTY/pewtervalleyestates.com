@@ -4,12 +4,15 @@ import { notFound } from "next/navigation"
 import { CalendlyPopupLink } from "@/components/CalendlyWidgets"
 import { JsonLd } from "@/components/JsonLd"
 import { PageViewTracker } from "@/components/PageViewTracker"
+import { RealScoutListings } from "@/components/RealScoutListings"
 import { RelatedPages } from "@/components/RelatedPages"
 import { allMarketingPathSegments, getMarketingPage, segmentsToKey } from "@/lib/marketing-pages"
 import { buildPageMetadata, DEFAULT_OG_IMAGE_PATH } from "@/lib/metadata"
 import { generateBreadcrumbSchema, generateFAQSchema, generateWebPageSchema } from "@/lib/schema"
 import { SITE_CONFIG } from "@/lib/site-contact"
 import styles from "./marketing.module.css"
+
+const LISTINGS_SEARCH_PATHS = new Set(["homes-for-sale", "listings", "buy-a-home"])
 
 type Props = {
   params: Promise<{ path: string[] }>
@@ -70,6 +73,8 @@ export default async function MarketingCatchAllPage({ params }: Props) {
   ]
   const faqs = page.faqs?.length ? page.faqs : defaultFaqs
   const faqSchema = generateFAQSchema(faqs)
+  const pageKey = segmentsToKey(path)
+  const showListingsSearch = LISTINGS_SEARCH_PATHS.has(pageKey)
 
   return (
     <div className={styles.wrap}>
@@ -94,6 +99,7 @@ export default async function MarketingCatchAllPage({ params }: Props) {
               {paragraph}
             </p>
           ))}
+          {showListingsSearch ? <RealScoutListings /> : null}
           <section className={styles.faqSection} aria-labelledby="marketing-faqs">
             <h2 id="marketing-faqs" className={styles.h2}>
               Frequently Asked Questions

@@ -15,8 +15,8 @@ export const MARKETING_PAGES: Record<string, MarketingPage> = {
     description: `Browse homes for sale in Silverado Ranch, Pewter Valley Estates, and Southwest Las Vegas (89183). Expert buyer guidance from Dr. Jan Duffy. Call ${SITE_CONFIG.phone}.`,
     h1: "Homes for Sale in Silverado Ranch & Pewter Valley Estates",
     paragraphs: [
-      "Use the live search tools on this site to explore current inventory, then align tours to your commute, schools, and lifestyle priorities.",
-      "Dr. Jan Duffy provides buyer representation from search through closing, including negotiation support and neighborhood context across Henderson and Clark County.",
+      "Browse current homes for sale below, then tell Dr. Jan Duffy which ones fit your commute, budget, and must-haves so tours stay focused.",
+      "You get buyer help from first search through closing—including offer support and neighborhood context across Henderson and Clark County.",
     ],
   },
   "buy-a-home": {
@@ -26,6 +26,7 @@ export const MARKETING_PAGES: Record<string, MarketingPage> = {
     paragraphs: [
       "Buying a home is easier when you understand financing timelines, inspections, and how offers are evaluated when several buyers want the same home.",
       "Dr. Jan Duffy helps you turn current listings and recent sales into a practical plan: neighborhoods, property condition, and pricing aligned to your goals.",
+      "Start with the home search on this page, then book a short call to build a short list before you spend weekends touring the wrong addresses.",
     ],
   },
   "buyer-checklist": {
@@ -42,7 +43,7 @@ export const MARKETING_PAGES: Record<string, MarketingPage> = {
     description: `View listings and market context for Silverado Ranch, Pewter Valley Estates, and surrounding Las Vegas communities. Call ${SITE_CONFIG.phone}.`,
     h1: "Browse Listings",
     paragraphs: [
-      "This hub connects you to live home search while keeping local context for Silverado Ranch and the broader Southwest Las Vegas market.",
+      "Use the home search below for current listings, with local context for Silverado Ranch and the broader Southwest Las Vegas market.",
       "For a curated short list based on your must-haves, contact Dr. Jan Duffy for a buyer strategy session.",
     ],
   },
@@ -224,8 +225,25 @@ export const MARKETING_PAGES: Record<string, MarketingPage> = {
     description: `About Dr. Jan Duffy—Silverado Ranch, Henderson, and Las Vegas Valley real estate, including Pewter Valley Estates. Call ${SITE_CONFIG.phone}.`,
     h1: "About Dr. Jan Duffy",
     paragraphs: [
-      "Dr. Jan Duffy, a Las Vegas REALTOR®, focuses on clear communication, neighborhood-level expertise, and a process that keeps you informed at every step.",
-      "Whether you are buying or selling, you deserve representation that respects your goals and timeline.",
+      "Dr. Jan Duffy is a Las Vegas REALTOR® with Berkshire Hathaway HomeServices Nevada Properties (license S.0197614.LLC), licensed since 2008 and grounded in decades of local Las Vegas experience.",
+      "She focuses on Pewter Valley Estates, Silverado Ranch (89183), and nearby Southwest Las Vegas—helping buyers and sellers with clear pricing, practical next steps, and honest neighborhood context.",
+      "Expect straight answers, regular updates, and a process built around your timeline—not pressure tactics. Call or schedule a 15-minute consultation when you are ready to talk through options.",
+    ],
+    faqs: [
+      {
+        question: "Who is Dr. Jan Duffy?",
+        answer:
+          "Dr. Jan Duffy is a REALTOR® with Berkshire Hathaway HomeServices Nevada Properties, license S.0197614.LLC. She helps buyers and sellers in Pewter Valley Estates, Silverado Ranch, and nearby Las Vegas/Henderson neighborhoods.",
+      },
+      {
+        question: "What areas does she focus on?",
+        answer:
+          "Primary focus is Pewter Valley Estates within Silverado Ranch (89183), plus nearby Southwest Las Vegas and Henderson pockets when your search expands.",
+      },
+      {
+        question: "How do I get started?",
+        answer: `Call ${SITE_CONFIG.phone}, use the contact page, or book a 15-minute consultation. Bring your timeline, budget range, and top must-haves.`,
+      },
     ],
   },
   "richmond-demo": {
@@ -279,26 +297,27 @@ export const MARKETING_PAGES: Record<string, MarketingPage> = {
     description: `Frequently asked questions about Pewter Valley Estates, Silverado Ranch, and Southwest Las Vegas real estate. Call ${SITE_CONFIG.phone}.`,
     h1: "Frequently Asked Questions",
     paragraphs: [
-      "These answers are for general education; every transaction has unique facts. For advice tailored to your situation, reach out directly.",
-      "For property-specific guidance, a short call can save time and reduce avoidable mistakes.",
-      "The FAQ content here is focused on recurring buyer and seller questions in Pewter Valley Estates, Silverado Ranch, and nearby Las Vegas/Henderson neighborhoods.",
-      "When a decision depends on one property, homeowners association rules, or loan structure, use these answers as a starting point and confirm with current data.",
+      "These answers cover the questions buyers and sellers ask most about Pewter Valley Estates and Silverado Ranch. Every deal still needs address-level details—call when you want a plan for your timeline.",
     ],
     faqs: [
       {
-        question: "Do these FAQ answers apply to every property in 89183?",
+        question: "Is Pewter Valley Estates still selling new construction?",
         answer:
-          "Not always. They are general guidance. Final decisions still depend on property condition, homeowners association rules, financing, and current market conditions.",
+          "No. The Richmond American community launch finished; homes here now sell as previously owned homes. Confirm condition, updates, and association rules for each address.",
       },
       {
-        question: "Can I get guidance for my specific timeline and goals?",
+        question: "How do I see current homes for sale in 89183?",
         answer:
-          "Yes. A brief consultation can align your timing, budget, and neighborhood priorities into a practical next-step plan.",
+          "Use the Homes for Sale page on this site to browse current listings, then call Dr. Jan Duffy for a short list matched to your budget and commute.",
       },
       {
-        question: "Where should I start if I am deciding between buying and selling first?",
+        question: "Should I buy or sell first?",
         answer:
-          "Start with financing and timing constraints, then compare scenario outcomes using local inventory, valuation ranges, and transaction timelines.",
+          "It depends on financing, how quickly you need to move, and local inventory. A short consultation can compare both paths with current pricing and timelines.",
+      },
+      {
+        question: "How do I get a home value for my Silverado Ranch property?",
+        answer: `Request a valuation on this site or call ${SITE_CONFIG.phone}. A useful range uses recent nearby sales, current competition, and your home’s condition—not a generic online estimate alone.`,
       },
     ],
   },

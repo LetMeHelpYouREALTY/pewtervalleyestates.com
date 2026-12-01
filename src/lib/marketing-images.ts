@@ -1,9 +1,9 @@
 /**
- * First-party marketing image paths. Files are produced by `scripts/generate-site-images.mjs`
- * (run locally with OPENROUTER_API_KEY or via `.github/workflows/generate-site-images.yml` using GitHub Actions secrets).
+ * First-party marketing image paths under `public/`.
+ * Prefer committed local assets so the hero never depends on a missing generated PNG.
  */
 export const MARKETING_IMAGES = {
-  hero: "/images/hero-marketing.png",
-  og: "/images/og-marketing.png",
-  community: "/photos/pewter-valley-community.png",
+  hero: "/images/hero-marketing.jpg",
+  og: "/images/og-marketing.jpg",
+  community: "/photos/pewter-valley-community.jpg",
 } as const
