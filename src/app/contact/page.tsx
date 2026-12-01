@@ -85,7 +85,7 @@ export default function ContactPage() {
             <h2 id="contact-form-heading" className={styles.h2}>
               Schedule a consultation
             </h2>
-            <CalendlyInlineWidget title="Book your 15-minute call" />
+            <CalendlyInlineWidget title="Book your 15-minute call" showHeading={false} />
             <p className={styles.calendlyCta}>
               Looking for neighborhood details first?{" "}
               <Link href="/neighborhood-insights" className={styles.calendlyLink}>
@@ -102,6 +102,18 @@ export default function ContactPage() {
             <NAPDisplay showGoogleReviewsLink showDirections />
           </aside>
         </div>
+
+        <section className={styles.faqSection} aria-labelledby="contact-faq">
+          <h2 id="contact-faq" className={styles.h2}>
+            Frequently Asked Questions
+          </h2>
+          {contactFaqs.map((faq) => (
+            <details key={faq.question} className={styles.faqItem}>
+              <summary>{faq.question}</summary>
+              <p>{faq.answer}</p>
+            </details>
+          ))}
+        </section>
       </div>
     </div>
   )

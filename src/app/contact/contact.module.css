@@ -106,6 +106,30 @@
   margin-top: var(--space-10);
 }
 
+.faqSection {
+  margin-top: var(--space-10);
+}
+
+.faqItem {
+  border: 1px solid var(--color-slate-200);
+  border-radius: var(--radius-md);
+  padding: var(--space-3) var(--space-4);
+  background: var(--color-white);
+  margin-bottom: var(--space-3);
+}
+
+.faqItem summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--color-slate-900);
+}
+
+.faqItem p {
+  margin: var(--space-3) 0 0;
+  color: var(--color-slate-700);
+  line-height: 1.7;
+}
+
 .srOnly {
   position: absolute;
   width: 1px;

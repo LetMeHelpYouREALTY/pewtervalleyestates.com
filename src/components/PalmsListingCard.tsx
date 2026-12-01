@@ -1,6 +1,6 @@
 /**
  * PalmsListingCard — Featured listing widget for Palms Place #822
- * MLS# 2782527 · $437,777 · Active
+ * Listing #2782527 · $437,777 · Active
  *
  * TO REMOVE when listing sells:
  *   1. Delete this file
@@ -94,7 +94,7 @@ export function PalmsListingCard() {
           4381 W Flamingo Rd #822 · Palms Place
         </div>
         <div style={{ fontSize: "13px", color: "#94a3b8", marginTop: "2px" }}>
-          Las Vegas, NV 89103 · MLS# 2782527
+          Las Vegas, NV 89103 · Listing #2782527
         </div>
       </div>
 
@@ -102,7 +102,7 @@ export function PalmsListingCard() {
       <div style={{ display: "flex", flexWrap: "wrap" as const, gap: "8px", marginBottom: "20px" }}>
         {[
           "🏨 STR Permitted",
-          "💡 HOA Covers All Utilities",
+          "💡 Association Covers All Utilities",
           "🏢 8th Floor Corner",
           "📐 1,220 SF",
           "🌟 Strip Views",

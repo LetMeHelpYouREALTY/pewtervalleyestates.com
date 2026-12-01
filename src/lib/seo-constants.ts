@@ -16,7 +16,7 @@ export const SILVERADO_RANCH = {
     avgPricePerSqFtDisplay: "$269",
     homesForSaleDisplay: "391",
     footnote:
-      "Illustrative figures from public market overviews; inventory, prices, and $/sf change daily. Ask Dr. Jan Duffy for a current MLS snapshot on the homes you care about.",
+      "Illustrative figures from public market overviews; inventory, prices, and price per square foot change daily. Ask Dr. Jan Duffy for current pricing on the homes you care about.",
   },
   masterPlan: {
     developer: "American West",
@@ -62,7 +62,7 @@ export const NEIGHBORHOOD_KEYWORDS = [
   "89183 homes for sale",
   "Clark County NV 89183 real estate",
   "Henderson NV 89123 homes",
-  "Richmond American resale Silverado Ranch",
+  "Richmond American homes Silverado Ranch",
   "Dr. Jan Duffy real estate",
   "Las Vegas Valley buyer agent",
   "Las Vegas Valley listing agent",

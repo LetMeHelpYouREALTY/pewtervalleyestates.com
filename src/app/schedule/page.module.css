@@ -40,3 +40,33 @@
   color: var(--color-indigo-700);
   font-weight: 600;
 }
+
+.h2 {
+  margin: var(--space-8) 0 var(--space-4);
+  color: var(--color-indigo-700);
+  font-size: 1.35rem;
+}
+
+.faqSection {
+  margin-top: var(--space-8);
+}
+
+.faqItem {
+  border: 1px solid var(--color-slate-200);
+  border-radius: var(--radius-md);
+  padding: var(--space-3) var(--space-4);
+  background: var(--color-white);
+  margin-bottom: var(--space-3);
+}
+
+.faqItem summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--color-slate-900);
+}
+
+.faqItem p {
+  margin: var(--space-3) 0 0;
+  color: var(--color-slate-700);
+  line-height: 1.7;
+}

@@ -14,7 +14,7 @@ import { SITE_CONFIG } from "@/lib/site-contact"
 import styles from "./page.module.css"
 
 const HOME_TITLE = `Pewter Valley Estates & Silverado Ranch Real Estate | ${SITE_CONFIG.name}`
-const HOME_DESCRIPTION = `Browse MLS homes in Pewter Valley Estates & Silverado Ranch (89183), Henderson. Buyer and seller guidance from ${SITE_CONFIG.name}. Call ${SITE_CONFIG.phone}.`
+const HOME_DESCRIPTION = `Browse homes for sale in Pewter Valley Estates & Silverado Ranch (89183), Henderson. Buyer and seller guidance from ${SITE_CONFIG.name}. Call ${SITE_CONFIG.phone}.`
 
 export const metadata: Metadata = buildPageMetadata({
   title: HOME_TITLE,
@@ -26,28 +26,28 @@ export const metadata: Metadata = buildPageMetadata({
 const faqData = [
   {
     question: "What is Pewter Valley Estates?",
-    answer: `Pewter Valley Estates is a community within Silverado Ranch—a sold-out Richmond American master-planned pocket in Southwest Las Vegas (zip code 89183), at Pyle Avenue and S Rancho Destino Rd. It features ranch-style homes from 1,950 to 2,240 square feet with 3-4 bedrooms. The community is now in the resale market phase.`,
+    answer: `Pewter Valley Estates is a community within Silverado Ranch—a sold-out Richmond American neighborhood in Southwest Las Vegas (zip code 89183), at Pyle Avenue and S Rancho Destino Rd. Homes are ranch-style, about 1,950 to 2,240 square feet, with 3–4 bedrooms. New construction is finished; homes here sell as existing (previously owned) homes.`,
   },
   {
     question: "Who is Dr. Jan Duffy?",
     answer:
-      "Dr. Jan Duffy is a specialized real estate agent focused on Silverado Ranch and Pewter Valley Estates (a community within Silverado Ranch), plus Southwest Las Vegas. With deep local market knowledge and expertise in resale transactions, market analysis, and investment properties, she helps buyers, sellers, and investors navigate neighborhood-specific dynamics.",
+      "Dr. Jan Duffy is a local real estate agent focused on Silverado Ranch and Pewter Valley Estates (a community within Silverado Ranch), plus Southwest Las Vegas. She helps buyers, sellers, and investors with pricing, home search, and neighborhood specifics—not generic citywide advice.",
   },
   {
     question: "What types of homes are available in Pewter Valley Estates?",
-    answer: `Pewter Valley Estates features ranch-style, single-story homes built by Richmond American Homes. Homes range from 1,950 to 2,240 square feet with 3-4 bedrooms. All homes feature modern floor plans, energy-efficient designs, and are situated on well-maintained lots in a quiet, parks and community amenities.`,
+    answer: `Pewter Valley Estates features ranch-style, single-story homes built by Richmond American Homes. Homes range from about 1,950 to 2,240 square feet with 3–4 bedrooms, modern floor plans, and energy-efficient designs on well-maintained lots near local parks.`,
   },
   {
     question: "Where is Pewter Valley Estates located?",
-    answer: `Pewter Valley Estates sits within Silverado Ranch in Southwest Las Vegas—Pyle Avenue and S Rancho Destino Rd, zip code 89183. The community offers easy access to I-15 and Las Vegas Boulevard, while maintaining a peaceful, rural-urban balance. Nearby amenities include Somerset Hills Park, Goett Family Park, Jimmy Pettyjohn Jr. Park, and the Southern Highlands Golf Club.`,
+    answer: `Pewter Valley Estates sits within Silverado Ranch in Southwest Las Vegas—Pyle Avenue and S Rancho Destino Rd, zip code 89183. You get convenient access to I-15 and Las Vegas Boulevard. Nearby parks include Somerset Hills Park, Goett Family Park, and Jimmy Pettyjohn Jr. Park, plus the Southern Highlands Golf Club.`,
   },
   {
     question: "How can I buy or sell a home in Pewter Valley Estates?",
-    answer: `Contact Dr. Jan Duffy at ${SITE_CONFIG.phone} for expert representation in buying or selling Pewter Valley Estates properties. Dr. Jan Duffy provides comprehensive services including market analysis, home valuations, buyer representation, seller marketing, and investment property consultation.`,
+    answer: `Call Dr. Jan Duffy at ${SITE_CONFIG.phone}. She helps with home search, pricing, buyer representation, seller marketing, and investment questions for Pewter Valley Estates and nearby Silverado Ranch.`,
   },
   {
     question: "Does Dr. Jan Duffy serve Silverado Ranch and Henderson?",
-    answer: `Yes. Silverado Ranch spans parts of Henderson and southeast Clark County (including 89123 and 89183). Pewter Valley Estates is a community within Silverado Ranch. Visit the Silverado Ranch page on this site for area context, then call ${SITE_CONFIG.phone} to align MLS search and tours to your commute, schools, and lifestyle priorities.`,
+    answer: `Yes. Silverado Ranch spans parts of Henderson and southeast Clark County (including 89123 and 89183). Pewter Valley Estates is a community within Silverado Ranch. Visit the Silverado Ranch page on this site, then call ${SITE_CONFIG.phone} to match home tours to your commute, schools, and lifestyle priorities.`,
   },
 ]
 
@@ -79,8 +79,8 @@ export default function HomePage() {
           </p>
           <p className={styles.listingsSubtitle}>
             Weighing a Pewter Valley Estates home as a residence or a rental? Dr. Jan Duffy can pull
-            recent Pewter Valley Estates sales from the MLS and compare floor plans with you before
-            you make an offer.
+            recent Pewter Valley Estates sales and compare floor plans with you before you make an
+            offer.
           </p>
         </div>
       </section>

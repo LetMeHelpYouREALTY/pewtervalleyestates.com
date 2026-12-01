@@ -12,7 +12,7 @@ export type MarketingPage = {
 export const MARKETING_PAGES: Record<string, MarketingPage> = {
   "homes-for-sale": {
     title: `Homes for Sale | ${SITE_CONFIG.businessName}`,
-    description: `Browse MLS-backed homes for sale in Silverado Ranch, Pewter Valley Estates, and Southwest Las Vegas (89183). Expert buyer guidance from Dr. Jan Duffy. Call ${SITE_CONFIG.phone}.`,
+    description: `Browse homes for sale in Silverado Ranch, Pewter Valley Estates, and Southwest Las Vegas (89183). Expert buyer guidance from Dr. Jan Duffy. Call ${SITE_CONFIG.phone}.`,
     h1: "Homes for Sale in Silverado Ranch & Pewter Valley Estates",
     paragraphs: [
       "Use the live search tools on this site to explore current inventory, then align tours to your commute, schools, and lifestyle priorities.",
@@ -24,8 +24,8 @@ export const MARKETING_PAGES: Record<string, MarketingPage> = {
     description: `Step-by-step buyer guidance for Silverado Ranch and Southwest Las Vegas—including Pewter Valley Estates (89183). Call ${SITE_CONFIG.phone}.`,
     h1: "Buy a Home in Southwest Las Vegas with Confidence",
     paragraphs: [
-      "Buying a home is easier when you understand financing timelines, inspections, and how offers are evaluated in a competitive resale market.",
-      "Dr. Jan Duffy helps you translate MLS data into a practical plan: neighborhoods, property condition, and pricing strategy aligned to your goals.",
+      "Buying a home is easier when you understand financing timelines, inspections, and how offers are evaluated when several buyers want the same home.",
+      "Dr. Jan Duffy helps you turn current listings and recent sales into a practical plan: neighborhoods, property condition, and pricing aligned to your goals.",
     ],
   },
   "buyer-checklist": {
@@ -33,7 +33,7 @@ export const MARKETING_PAGES: Record<string, MarketingPage> = {
     description: `A practical buyer checklist for Las Vegas and Henderson—including Silverado Ranch and Pewter Valley Estates. Questions? Call ${SITE_CONFIG.phone}.`,
     h1: "Home Buyer Checklist",
     paragraphs: [
-      "Use this page as a lightweight roadmap: budget, pre-approval, search criteria, tours, offer strategy, due diligence, and closing preparation.",
+      "Use this page as a lightweight roadmap: budget, lender pre-approval, search criteria, tours, offer strategy, inspections, and closing preparation.",
       "If you want a personalized checklist for Pewter Valley Estates or nearby pockets, reach out for a short consultation.",
     ],
   },
@@ -42,30 +42,30 @@ export const MARKETING_PAGES: Record<string, MarketingPage> = {
     description: `View listings and market context for Silverado Ranch, Pewter Valley Estates, and surrounding Las Vegas communities. Call ${SITE_CONFIG.phone}.`,
     h1: "Browse Listings",
     paragraphs: [
-      "This hub connects you to MLS-driven search while keeping local context for Silverado Ranch and the broader Southwest Las Vegas market.",
+      "This hub connects you to live home search while keeping local context for Silverado Ranch and the broader Southwest Las Vegas market.",
       "For a curated short list based on your must-haves, contact Dr. Jan Duffy for a buyer strategy session.",
     ],
   },
   "investment-properties": {
     title: `Investment Properties | ${SITE_CONFIG.businessName}`,
-    description: `Investment real estate in Las Vegas and Henderson—including Silverado Ranch and resale opportunities near Pewter Valley Estates. Call ${SITE_CONFIG.phone}.`,
+    description: `Investment real estate in Las Vegas and Henderson—including Silverado Ranch and existing-home opportunities near Pewter Valley Estates. Call ${SITE_CONFIG.phone}.`,
     h1: "Investment Properties in Las Vegas & Henderson",
     paragraphs: [
-      "Investors benefit from clear rent comps, HOA constraints, and realistic renovation timelines—especially in older neighborhoods with stable demand drivers.",
+      "Investors benefit from clear rent comparisons, homeowners association rules, and realistic renovation timelines—especially in older neighborhoods with steady renter demand.",
       "Dr. Jan Duffy can help you compare scenarios and connect you with trusted local vendors when needed. This is not tax or legal advice; consult licensed professionals for those topics.",
-      "For Silverado Ranch and nearby 89183 segments, underwriting usually depends on realistic rent assumptions, vacancy expectations, HOA rules, and property condition rather than headline list price alone.",
+      "For Silverado Ranch and nearby 89183 pockets, the numbers usually depend on realistic rent assumptions, empty-month expectations, homeowners association rules, and property condition—not list price alone.",
       "A practical investment review compares hold-as-rental, light-value-add, and long-term appreciation scenarios using conservative assumptions for repair and carrying costs.",
     ],
     faqs: [
       {
         question: "What should investors review before buying in Silverado Ranch?",
         answer:
-          "Start with rent comparables, HOA restrictions, expected maintenance, and vacancy assumptions. Then model cash flow under conservative financing and operating costs.",
+          "Start with nearby rent examples, homeowners association restrictions, expected maintenance, and empty-month assumptions. Then model cash flow with conservative loan and operating costs.",
       },
       {
         question: "How do I compare two investment homes fairly?",
         answer:
-          "Use a side-by-side model including purchase price, projected rent, taxes, insurance, HOA dues, repairs, and financing terms so each option is evaluated on the same basis.",
+          "Use a side-by-side model including purchase price, projected rent, taxes, insurance, homeowners association dues, repairs, and loan terms so each option is evaluated on the same basis.",
       },
       {
         question: "Is this investment guidance legal or tax advice?",
@@ -131,11 +131,11 @@ export const MARKETING_PAGES: Record<string, MarketingPage> = {
   },
   neighborhood: {
     title: `Pewter Valley Estates Neighborhood | ${SITE_CONFIG.businessName}`,
-    description: `Neighborhood overview for Pewter Valley Estates within Silverado Ranch—89183 ranch-style resale homes near Pyle Avenue & S Rancho Destino Rd. Call ${SITE_CONFIG.phone}.`,
+    description: `Neighborhood overview for Pewter Valley Estates within Silverado Ranch—89183 ranch-style existing homes near Pyle Avenue & S Rancho Destino Rd. Call ${SITE_CONFIG.phone}.`,
     h1: "Pewter Valley Estates Neighborhood Overview",
     paragraphs: [
       "Pewter Valley Estates is a community within Silverado Ranch, known for ranch-style homes and a quiet residential feel with convenient access to major corridors.",
-      "This page highlights what buyers and sellers should know about location, typical product, and how to search effectively in the resale market.",
+      "This page highlights what buyers and sellers should know about location, typical home styles, and how to search effectively among existing homes.",
     ],
   },
   "southwest-las-vegas": {
@@ -161,8 +161,8 @@ export const MARKETING_PAGES: Record<string, MarketingPage> = {
     description: `History and development context for Silverado Ranch—including Pewter Valley Estates and surrounding pockets. Call ${SITE_CONFIG.phone}.`,
     h1: "Silverado Ranch History",
     paragraphs: [
-      "Understanding how a community evolved helps buyers interpret HOA structures, builder patterns, and typical maintenance profiles.",
-      "For sourcing specifics on your target tract, ask Dr. Jan Duffy for MLS-backed details tied to your search.",
+      "Understanding how a community evolved helps buyers interpret homeowners association rules, builder patterns, and typical maintenance needs.",
+      "For details on a specific pocket of the community, ask Dr. Jan Duffy for current listing and sales data tied to your search.",
     ],
   },
   "silverado-ranch/getting-around": {
@@ -188,7 +188,7 @@ export const MARKETING_PAGES: Record<string, MarketingPage> = {
     description: `Amenities and lifestyle context for Pewter Valley Estates—Silverado Ranch / Southwest Las Vegas (89183). Call ${SITE_CONFIG.phone}.`,
     h1: "Pewter Valley Estates Amenities",
     paragraphs: [
-      "Community amenities vary by tract and HOA—confirm what applies to a specific address during due diligence.",
+      "Community amenities vary by pocket and homeowners association—confirm what applies to a specific address when you review the property details.",
       "Dr. Jan Duffy can help you compare homes with a consistent checklist so you are evaluating apples-to-apples.",
     ],
   },
@@ -230,29 +230,29 @@ export const MARKETING_PAGES: Record<string, MarketingPage> = {
   },
   "richmond-demo": {
     title: `Richmond American Homes | ${SITE_CONFIG.businessName}`,
-    description: `Richmond American Homes context for Pewter Valley Estates—resale-focused guidance in Silverado Ranch / 89183. Call ${SITE_CONFIG.phone}.`,
+    description: `Richmond American Homes context for Pewter Valley Estates—guidance for existing homes in Silverado Ranch / 89183. Call ${SITE_CONFIG.phone}.`,
     h1: "Richmond American Homes in Pewter Valley Estates",
     paragraphs: [
-      "Pewter Valley Estates includes Richmond American product that is now primarily resale-driven.",
-      "If you are comparing similar floor plans, ask for a targeted comp analysis tied to condition, upgrades, and lot variables.",
-      "Because this is largely a resale market, model names should be secondary to actual condition, update quality, and lot-specific tradeoffs.",
+      "Pewter Valley Estates includes Richmond American homes that now sell mainly as previously owned homes.",
+      "If you are comparing similar floor plans, ask for a side-by-side price comparison tied to condition, upgrades, and lot differences.",
+      "Because most homes here are previously owned, floor-plan names matter less than actual condition, updates, and lot tradeoffs.",
       "Use this page for context, then validate decisions with current listings and recent sold comparables in the same micro-area.",
     ],
     faqs: [
       {
         question: "Are Richmond American homes here new construction?",
         answer:
-          "Generally no. In Pewter Valley Estates, Richmond American inventory is primarily resale, so each property should be evaluated by condition and upgrades.",
+          "Generally no. In Pewter Valley Estates, Richmond American homes are mostly previously owned, so each property should be evaluated by condition and upgrades.",
       },
       {
         question: "How should I compare similar floor plans?",
         answer:
-          "Compare recent solds for similar plans and then adjust for renovation level, lot orientation, and deferred maintenance instead of relying on plan labels alone.",
+          "Compare recent sold homes with similar floor plans, then adjust for renovation level, lot orientation, and unfinished repairs instead of relying on plan names alone.",
       },
       {
         question: "What is the next step after reviewing this page?",
         answer:
-          "Move to live listings and sold data, then request an address-level comparison to validate pricing and negotiation strategy.",
+          "Move to current homes for sale and recent sold prices, then request an address-level comparison to check pricing and negotiation strategy.",
       },
     ],
   },
@@ -282,13 +282,13 @@ export const MARKETING_PAGES: Record<string, MarketingPage> = {
       "These answers are for general education; every transaction has unique facts. For advice tailored to your situation, reach out directly.",
       "For property-specific guidance, a short call can save time and reduce avoidable mistakes.",
       "The FAQ content here is focused on recurring buyer and seller questions in Pewter Valley Estates, Silverado Ranch, and nearby Las Vegas/Henderson neighborhoods.",
-      "When a decision depends on one property, HOA rules, or financing structure, use these answers as a starting point and confirm with current data.",
+      "When a decision depends on one property, homeowners association rules, or loan structure, use these answers as a starting point and confirm with current data.",
     ],
     faqs: [
       {
         question: "Do these FAQ answers apply to every property in 89183?",
         answer:
-          "Not always. They are general guidance. Final decisions still depend on property condition, HOA rules, financing, and current market conditions.",
+          "Not always. They are general guidance. Final decisions still depend on property condition, homeowners association rules, financing, and current market conditions.",
       },
       {
         question: "Can I get guidance for my specific timeline and goals?",

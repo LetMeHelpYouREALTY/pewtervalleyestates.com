@@ -2,18 +2,24 @@ import { SITE_CONFIG } from "@/lib/site-contact"
 import styles from "./GoogleReviews.module.css"
 
 export function GoogleReviews() {
+  const reviewsUrl = SITE_CONFIG.googleReviewsUrl || SITE_CONFIG.googleBusinessProfile
+  const profileUrl = SITE_CONFIG.googleBusinessProfile || SITE_CONFIG.googleReviewsUrl
+
   return (
-    <section className={styles.googleReviews}>
+    <section className={styles.googleReviews} aria-labelledby="google-reviews-heading">
       <div className={styles.container}>
         <div className={styles.reviewsHeader}>
-          <h2>Google Reviews</h2>
-          <p>See what our clients say about working with Dr. Jan Duffy</p>
+          <h2 id="google-reviews-heading">What Clients Say on Google</h2>
+          <p>
+            Read recent Google reviews for Dr. Jan Duffy, or leave feedback after your
+            transaction—both help neighbors choose local help with confidence.
+          </p>
         </div>
 
         <div className={styles.reviewsActions}>
-          {SITE_CONFIG.googleReviewsUrl ? (
+          {reviewsUrl ? (
             <a
-              href={SITE_CONFIG.googleReviewsUrl}
+              href={reviewsUrl}
               target="_blank"
               rel="noopener noreferrer"
               className={`${styles.reviewButton} ${styles.primary}`}
@@ -28,26 +34,26 @@ export function GoogleReviews() {
                 <title>Star</title>
                 <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
               </svg>
-              Write a Review on Google
+              Write a Google Review
             </a>
           ) : null}
-          {SITE_CONFIG.googleBusinessProfile ? (
+          {profileUrl ? (
             <a
-              href={SITE_CONFIG.googleBusinessProfile}
+              href={profileUrl}
               target="_blank"
               rel="noopener noreferrer"
               className={`${styles.reviewButton} ${styles.secondary}`}
             >
-              View All Google Reviews
+              View Google Reviews
             </a>
-          ) : null}
-        </div>
-
-        <div className={styles.reviewsPlaceholder}>
-          <p>
-            Reviews will be displayed here. Connect your Google Business Profile to show live
-            reviews.
-          </p>
+          ) : (
+            <a
+              href="/contact"
+              className={`${styles.reviewButton} ${styles.secondary}`}
+            >
+              Ask Dr. Jan Duffy for recent client feedback
+            </a>
+          )}
         </div>
       </div>
     </section>

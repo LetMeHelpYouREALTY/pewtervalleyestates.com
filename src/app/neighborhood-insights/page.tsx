@@ -29,7 +29,7 @@ const faqData = [
   {
     question: "What home styles are common in this area?",
     answer:
-      "The area includes ranch-style and single-story homes, with many resale options that vary by lot size, upgrades, and HOA context.",
+      "The area includes ranch-style and single-story homes. Most homes are previously owned, and details like lot size, upgrades, and homeowners association rules vary by address.",
   },
   {
     question: "How can I compare this neighborhood with nearby options?",
@@ -43,7 +43,7 @@ const quickFacts = [
   ["Zip Code", "89183"],
   ["Area", "Silverado Ranch / Southwest Las Vegas"],
   ["Typical Product", "Ranch-style and single-story homes"],
-  ["Market Phase", "Resale"],
+  ["Market Phase", "Existing (previously owned) homes"],
   ["Nearby Corridors", "I-15 and I-215 access"],
 ] as const
 

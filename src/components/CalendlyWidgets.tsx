@@ -46,15 +46,18 @@ export function CalendlyPopupLink({
 type CalendlyInlineWidgetProps = {
   title?: string
   url?: string
+  /** Set false when the parent section already provides the heading. */
+  showHeading?: boolean
 }
 
 export function CalendlyInlineWidget({
   title = "Book a consultation",
   url = DEFAULT_CALENDLY_URL,
+  showHeading = true,
 }: CalendlyInlineWidgetProps) {
   return (
     <section aria-label={title} className={styles.inlineSection}>
-      <h2 className={styles.inlineTitle}>{title}</h2>
+      {showHeading ? <h2 className={styles.inlineTitle}>{title}</h2> : null}
       <div className={`calendly-inline-widget ${styles.inlineWidget}`} data-url={url} />
     </section>
   )

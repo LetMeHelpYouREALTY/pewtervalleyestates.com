@@ -65,6 +65,18 @@ export default function SchedulePage() {
 
         <NAPDisplay showGoogleReviewsLink showDirections variant="compact" />
         <CalendlyInlineWidget title="Book your consultation now" />
+
+        <section className={styles.faqSection} aria-labelledby="schedule-faq">
+          <h2 id="schedule-faq" className={styles.h2}>
+            Frequently Asked Questions
+          </h2>
+          {scheduleFaqs.map((faq) => (
+            <details key={faq.question} className={styles.faqItem}>
+              <summary>{faq.question}</summary>
+              <p>{faq.answer}</p>
+            </details>
+          ))}
+        </section>
       </div>
     </div>
   )

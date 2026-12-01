@@ -28,10 +28,10 @@ export function Pathways() {
               Get instant access to all available homes in Pewter Valley Estates. Expert guidance from search to closing.
             </p>
             <ul className={styles.pathBenefits}>
-              <li>✓ Access to all MLS listings</li>
+              <li>✓ Current homes for sale</li>
               <li>✓ Free home search &amp; alerts</li>
-              <li>✓ Expert negotiation</li>
-              <li>✓ Full buyer representation</li>
+              <li>✓ Offer and negotiation help</li>
+              <li>✓ Guidance from first tour to closing</li>
             </ul>
             <div className={styles.pathCtas}>
               <Link

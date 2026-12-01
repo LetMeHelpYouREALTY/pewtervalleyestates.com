@@ -31,7 +31,7 @@ export const pageRelationships: Record<string, { related: RelatedLink[] }> = {
       {
         href: "/investment-properties",
         label: "Investment Properties in Silverado Ranch",
-        description: "Analyze rental and resale opportunities",
+        description: "Compare rental and investment options",
       },
       {
         href: "/faq",
@@ -46,7 +46,7 @@ export const pageRelationships: Record<string, { related: RelatedLink[] }> = {
       {
         href: "/neighborhood",
         label: "Pewter Valley Estates (in Silverado Ranch)",
-        description: "Richmond American resale community",
+        description: "Richmond American homes, now existing-home sales",
       },
     ],
   },

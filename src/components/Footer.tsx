@@ -54,11 +54,11 @@ export function Footer() {
         <div className={styles.container}>
           <div className={styles.ctaContent}>
             <div>
-              <p className={styles.ctaEyebrow}>Luxury Las Vegas Real Estate</p>
-              <h2>Ready to explore Silverado Ranch &amp; the Las Vegas Valley?</h2>
+              <p className={styles.ctaEyebrow}>Silverado Ranch &amp; Southwest Las Vegas</p>
+              <h2>Ready to explore homes in Pewter Valley Estates?</h2>
               <p>
-                Schedule a private consultation with Dr. Jan Duffy and explore the most exclusive
-                homes in Southwest Las Vegas.
+                Schedule a short consultation with Dr. Jan Duffy for buying or selling help in
+                Southwest Las Vegas and nearby Silverado Ranch.
               </p>
             </div>
             <div className={styles.ctaActions}>
@@ -133,11 +133,10 @@ export function Footer() {
           <div className={styles.footerGrid}>
             <div className={styles.footerBrand}>
               <p className={styles.footerTagline}>{SITE_CONFIG.businessName}</p>
-              <h3>Dr. Jan Duffy | Luxury Real Estate Advisor</h3>
+              <h3>Dr. Jan Duffy | Las Vegas Real Estate</h3>
               <p className={styles.footerDescription}>
-                Boutique representation for buyers, sellers, and investors seeking premium Southwest
-                Las Vegas properties. Personal service, data-backed strategies, and unmatched
-                neighborhood expertise.
+                Clear guidance for buyers, sellers, and investors in Southwest Las Vegas. Personal
+                service, practical pricing help, and neighborhood know-how you can use.
               </p>
               <div className={styles.footerContact}>
                 <div>

@@ -68,7 +68,7 @@ export function generateLocalBusinessSchema() {
     serviceType: [
       "Residential buyer representation",
       "Residential seller representation",
-      "MLS-backed home search",
+      "Home search and listing alerts",
       "Pricing and market analysis",
       "Investment property consultation",
     ],

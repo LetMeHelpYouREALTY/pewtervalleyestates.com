@@ -6,44 +6,45 @@ import styles from "./FeaturesSection.module.css"
 const features = [
   {
     icon: "home",
-    title: "Modern Home Designs",
+    title: "Ranch-Style Floor Plans",
     description:
-      "Contemporary floor plans with open concepts, high ceilings, and premium finishes throughout.",
-    highlight: "50+ Floor Plans",
+      "Single-story Richmond American homes with open layouts, about 1,950–2,240 sq ft and 3–4 bedrooms.",
+    highlight: "3 Launch Plans",
   },
   {
     icon: "pool",
-    title: "Resort-Style Amenities",
+    title: "Parks Nearby",
     description:
-      "Community pool, fitness center, clubhouse, and walking trails for an active lifestyle.",
-    highlight: "5-Star Amenities",
+      "Close to Somerset Hills Park, Goett Family Park, and Jimmy Pettyjohn Jr. Park for everyday outdoor space.",
+    highlight: "Local Parks",
   },
   {
     icon: "mapPin",
-    title: "Prime Las Vegas Location",
+    title: "Southwest Las Vegas Location",
     description:
-      "Convenient access to shopping, dining, entertainment, and major employment centers.",
-    highlight: "15 Min to Strip",
+      "Near Pyle Avenue and S Rancho Destino Rd (89183) with convenient access to I-15 and Las Vegas Boulevard.",
+    highlight: "ZIP 89183",
   },
   {
     icon: "leaf",
-    title: "Energy Efficient",
+    title: "Energy-Efficient Design",
     description:
-      "Built with the latest green technology to reduce utility costs and environmental impact.",
-    highlight: "LEED Certified",
+      "Modern builds with energy-efficient features that can help keep utility costs more predictable.",
+    highlight: "Efficient Homes",
   },
   {
     icon: "shield",
-    title: "10-Year Warranty",
-    description: "Comprehensive warranty coverage on all major systems and structural components.",
-    highlight: "Peace of Mind",
+    title: "Existing-Home Market",
+    description:
+      "New construction is finished; homes here sell as previously owned properties with address-level details to verify.",
+    highlight: "Existing Homes",
   },
   {
     icon: "dollar",
-    title: "Competitive Pricing",
+    title: "Local Pricing Help",
     description:
-      "Exceptional value with flexible financing options and special incentives available.",
-    highlight: "From $350K",
+      "Dr. Jan Duffy compares recent nearby sales so your offer or list price matches today’s market—not a guess.",
+    highlight: "Price Guidance",
   },
 ]
 

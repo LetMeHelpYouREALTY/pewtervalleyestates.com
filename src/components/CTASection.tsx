@@ -12,10 +12,10 @@ export function CTASection() {
       <div className={styles.container}>
         <div className={styles.ctaContent}>
           <div className={styles.ctaText}>
-            <h2 className={styles.ctaTitle}>Ready to Find Your Dream Home?</h2>
+            <h2 className={styles.ctaTitle}>Ready to Buy or Sell in Pewter Valley Estates?</h2>
             <p className={styles.ctaSubtitle}>
-              Join the growing community at Pewter Valley Estates. Limited homes available —
-              don&apos;t miss your chance to own a piece of Las Vegas luxury.
+              Get a clear next step for home search or listing strategy in Silverado Ranch (89183).
+              Book a short call with Dr. Jan Duffy—no pressure, just practical local guidance.
             </p>
             <div className={styles.ctaFeatures}>
               <div className={styles.feature}>

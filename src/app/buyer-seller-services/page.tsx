@@ -25,12 +25,12 @@ const faqData = [
   {
     question: "What services are included for buyers in Silverado Ranch?",
     answer:
-      "Buyer services include MLS-backed search setup, tour planning, offer strategy, negotiation, due diligence support, and closing coordination tailored to Silverado Ranch and nearby Las Vegas/Henderson neighborhoods.",
+      "Buyer help includes setting up your home search and alerts, planning tours, writing offers, negotiating, reviewing inspections and paperwork, and coordinating closing—focused on Silverado Ranch and nearby Las Vegas/Henderson neighborhoods.",
   },
   {
     question: "How do seller services differ for Pewter Valley Estates homes?",
     answer:
-      "Seller services focus on local comparable analysis, pricing strategy, presentation guidance, and a targeted online marketing plan built for buyers searching in zip code 89183 and surrounding areas.",
+      "Seller help focuses on recent nearby sales, a clear asking-price plan, prep tips before photos, and online marketing aimed at buyers searching in zip code 89183 and surrounding areas.",
   },
   {
     question: "How do I start as a buyer or seller?",
@@ -75,9 +75,9 @@ export default function BuyerSellerServicesPage() {
             <div className={styles.card}>
               <h2>For Home Buyers</h2>
               <ul>
-                <li>MLS-backed search setup and alerts</li>
-                <li>Tour planning by commute, schools, and budget fit</li>
-                <li>Offer strategy and negotiation support</li>
+                <li>Home search setup and new-listing alerts</li>
+                <li>Tour planning by commute, schools, and budget</li>
+                <li>Offer writing and negotiation support</li>
                 <li>Inspection and closing timeline guidance</li>
               </ul>
               <Link href="/buy-a-home" className={styles.ctaLink}>
@@ -87,10 +87,10 @@ export default function BuyerSellerServicesPage() {
             <div className={styles.card}>
               <h2>For Home Sellers</h2>
               <ul>
-                <li>Local comparable analysis and pricing plan</li>
-                <li>Pre-listing preparation checklist</li>
-                <li>Marketing strategy for 89183 buyer intent</li>
-                <li>Offer review and negotiation framework</li>
+                <li>Recent nearby sales and a clear pricing plan</li>
+                <li>Prep checklist before photos and showings</li>
+                <li>Marketing aimed at buyers searching 89183</li>
+                <li>Offer review and negotiation support</li>
               </ul>
               <Link href="/sell-your-home" className={styles.ctaLink}>
                 Open Seller Guide
@@ -110,7 +110,10 @@ export default function BuyerSellerServicesPage() {
 
           <section className={styles.faqSection} aria-labelledby="services-schedule">
             <h2 id="services-schedule">Book Buyer or Seller Strategy Time</h2>
-            <CalendlyInlineWidget title="Schedule your buyer or seller consultation" />
+            <CalendlyInlineWidget
+              title="Schedule your buyer or seller consultation"
+              showHeading={false}
+            />
           </section>
 
           <section className={styles.faqSection} aria-labelledby="services-social-proof">
