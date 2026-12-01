@@ -20,7 +20,7 @@ export function RealScoutListings() {
     trackEvent("listings_widget_loaded", {
       agent_id: AGENT,
       listing_status: "For Sale",
-      property_types: "SFR,MF,TC",
+      property_types: "SFR",
     })
 
     function onListingClick(e: Event) {
@@ -54,7 +54,8 @@ export function RealScoutListings() {
     el.setAttribute("agent-encoded-id", AGENT)
     el.setAttribute("sort-order", "STATUS_AND_SIGNIFICANT_CHANGE")
     el.setAttribute("listing-status", "For Sale")
-    el.setAttribute("property-types", "SFR,MF,TC")
+    // Pewter Valley Estates is ranch-style single-family; keep the feed focused.
+    el.setAttribute("property-types", "SFR")
     el.className = styles.realscoutWidget
     host.appendChild(el)
 

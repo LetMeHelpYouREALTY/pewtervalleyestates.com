@@ -88,3 +88,46 @@
   color: var(--color-slate-700);
   line-height: 1.7;
 }
+
+.profileRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-5);
+  margin: 0 0 var(--space-5);
+}
+
+.profilePhoto {
+  border-radius: var(--radius-md);
+  object-fit: cover;
+  width: 160px;
+  height: auto;
+}
+
+.gallery {
+  margin: var(--space-6) 0;
+}
+
+.galleryGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+}
+
+@media (min-width: 640px) {
+  .galleryGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.galleryItem {
+  margin: 0;
+}
+
+.galleryImage {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: var(--radius-md);
+  object-fit: cover;
+}
